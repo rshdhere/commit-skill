@@ -22,8 +22,8 @@ func isolate(t *testing.T) {
 func serve(t *testing.T, status int, body string) {
 	t.Helper()
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if !strings.Contains(r.URL.Path, "gemini-2.5-flash") {
-			t.Errorf("path = %q, want it to target gemini-2.5-flash", r.URL.Path)
+		if !strings.Contains(r.URL.Path, "gemini-3.5-flash") {
+			t.Errorf("path = %q, want it to target gemini-3.5-flash", r.URL.Path)
 		}
 		req, _ := io.ReadAll(r.Body)
 		if !strings.Contains(string(req), "the diff") {

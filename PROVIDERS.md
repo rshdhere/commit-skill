@@ -7,7 +7,7 @@ This document provides detailed information about all supported AI providers in 
 vibecheck supports 10 AI providers, each optimized for cost-efficiency and quality:
 
 1. **OpenAI** - GPT-4o-mini
-2. **Google Gemini** - gemini-2.5-flash
+2. **Google Gemini** - gemini-3.5-flash
 3. **Anthropic** - Claude 3.5 Haiku
 4. **Groq** - Llama 3.3 70B Versatile
 5. **xAI** - Grok Beta
@@ -35,9 +35,9 @@ vibecheck commit --provider openai
 
 ---
 
-### 2. Google Gemini (gemini-2.5-flash)
+### 2. Google Gemini (gemini-3.5-flash)
 
-**Model**: `gemini-2.5-flash`  
+**Model**: `gemini-3.5-flash`  
 **Cost**: $0.075/1M input tokens, $0.30/1M output tokens  
 **Speed**: Fast  
 **API Key**: Get from [Google AI Studio](https://aistudio.google.com/app/apikey)

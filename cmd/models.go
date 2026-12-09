@@ -41,9 +41,9 @@ var availableModels = []Model{
 	{
 		name:        "gemini",
 		displayName: "Google Gemini",
-		model:       "gemini-2.5-flash",
+		model:       "gemini-3.5-flash",
 		badge:       "",
-		description: "gemini-2.5-flash • Ultra-Fast • 1M context",
+		description: "gemini-3.5-flash • Ultra-Fast • 1M context",
 	},
 	{
 		name:        "anthropic",
